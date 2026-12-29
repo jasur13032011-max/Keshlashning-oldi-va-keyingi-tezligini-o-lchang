@@ -1,0 +1,1 @@
+# Keshlashning-oldi-va-keyingi-tezligini-o-lchang
